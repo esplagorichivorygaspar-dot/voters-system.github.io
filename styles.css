@@ -1,0 +1,207 @@
+/* ==========================================
+   Elegant Minimal Dashboard Styles
+   Author: You 💫
+========================================== */
+
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+body {
+  margin: 0;
+  background: #f7f9fc;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 240px;
+  background: #ffffff;
+  height: 100vh;
+  position: fixed;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e5e9f2;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.03);
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  color: #0a3c91;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 26px;
+  letter-spacing: 0.5px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+
+  color: #0b57d0;
+  transform: translateX(4px);
+}
+
+/* Logout link at bottom */
+.sidebar .logout {
+  margin-top: auto;
+  background: #fff0f0;
+  border: 1px solid #f2c4c4;
+  color: #b81d2a !important;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.sidebar .logout:hover {
+  background: #ffe0e0;
+}
+
+/* ===== Main Layout ===== */
+.main {
+  margin-left: 240px;
+  padding: 40px 36px;
+  min-height: 100vh;
+}
+h1 {
+  color: #0a3c91;
+  font-size: 30px;
+  margin-top: 0;
+  font-weight: 700;
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 22px;
+}
+.card {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 22px;
+  border: 1px solid #e5e9f2;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+.card h3 {
+  margin: 0;
+  font-size: 21px;
+  color: #0b57d0;
+  font-weight: 600;
+}
+.card p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ===== Tables ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  margin-top: 26px;
+  border: 1px solid #e5e9f2;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+}
+th, td {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #edf1f7;
+  text-align: left;
+}
+th {
+  background: #f3f7fd;
+  color: #0b57d0;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+tr:hover {
+  background: #f9fbff;
+}
+
+/* ===== Login Page ===== */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eaf2ff, #f9fbff);
+}
+.login-box {
+  background: #fff;
+  padding: 36px;
+  border-radius: 14px;
+  width: 360px;
+  border: 1px solid #e5e9f2;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+.login-box h2 {
+  text-align: center;
+  color: #0a3c91;
+  margin-top: 0;
+  font-weight: 700;
+}
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 18px;
+  border: 1px solid #d2d8e6;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.login-box input:focus {
+  border-color: #0b57d0;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.15);
+}
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #0b57d0;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+.login-box button:hover {
+  background: #094cc2;
+  transform: translateY(-2px);
+}
+.error {
+  color: #c21807;
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* ===== Smooth Hover Motion ===== */
+button, a, .card {
+  transition: all 0.25s ease;
+}
